@@ -19,7 +19,7 @@ public final class HomePage extends BrowserUtility{
 
 public HomePage(Browser browserName) {
 		super(browserName);
-		goToWebSite(JSONUTILITY.readJson(Env.QA));
+		goToWebSite(JSONUTILITY.readJson( "QA"));
 	}
 
 
